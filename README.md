@@ -40,7 +40,8 @@ snake-game/
 ```
 
 ## Screenshots
-
+![Game menu](screens/Snake_menu.JPG)
+![Game](screens/Snake_game.JPG)
 
 
 ## Roadmap
